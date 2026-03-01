@@ -1,0 +1,44 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Environment files
+.env
+.env.local
+
+# Node modules (if used)
+node_modules/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+
+# Database files
+*.sql
+*.sqlite
+*.db
+
+# Temporary files
+tmp/
+temp/
+
+# Cache files
+.cache/
+
+# Uploads (if user uploads files)
+uploads/
+
+# XAMPP / Local server files
+xampp/
+htdocs/
+
+# Composer dependencies (if used)
+vendor/
+
+# Backup files
+*.bak
+*.backup
